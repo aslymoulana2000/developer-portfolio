@@ -1,0 +1,380 @@
+/* PROJECT DETAILS PAGE */
+.project-details-page {
+    min-height: 100vh;
+    background: #faf9fc;
+    padding: 0 32px;
+}
+
+/* Page header */
+.details-header {
+    width: min(1500px, 100%);
+    height: 90px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eeeaf3;
+}
+
+.back-link {
+    color: #7135d5;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.details-header > span {
+    color: #898393;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* Main content */
+.details-container {
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    padding: 65px 0 100px;
+}
+
+/* Project heading */
+.details-eyebrow {
+    color: #7135d5;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.details-heading h1 {
+    max-width: 850px;
+    margin-top: 18px;
+    color: #211a2d;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+.details-heading > p:last-child {
+    max-width: 750px;
+    margin-top: 20px;
+    color: #777181;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+/* Screenshot section */
+.screenshot-section {
+    margin-top: 55px;
+}
+
+.screenshot-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.screenshot-heading h2 {
+    color: #282035;
+    font-size: 1.25rem;
+}
+
+.screenshot-heading span {
+    color: #7135d5;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/* Screenshot gallery */
+.screenshot-gallery {
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    min-height: 300px;
+    padding: 15px;
+    border: 1px solid #ffffff;
+    border-radius: 23px;
+    background: #e4e3e9;
+    box-shadow: 0 15px 40px #241a3515;
+}
+
+.gallery-image {
+    width: 100%;
+    max-height: 1200px;
+    display: block;
+    object-fit: contain;
+    border-radius: 8px;
+    animation: galleryFade 0.3s ease;
+}
+
+/* Gallery animation */
+@keyframes gallerFade {
+    from {
+        opacity: 0.5;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Previous and Next buttons */
+.gallery-button {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    transform: translateY(-50%);
+    border: 1px solid #ffffff70;
+    border-radius: 50%;
+    background: #ffffffed;
+    color: #5421ad;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.gallery-button:hover:not(:disabled) {
+    background: #a766ff;
+    color: white;
+    border-color: white;
+}
+
+.gallery-button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.gallery-previous {
+    left: 18px;
+}
+
+.gallery-next {
+    right: 18px;
+}
+
+/* Screenshot caption */
+.screenshot-caption {
+    margin-top: 25px;
+    color: #898393;
+    font-size: 0.82rem;
+    text-align: center;
+}
+
+/* Project links */
+.details-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.details-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 24px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+/* Live Demo */
+.live-demo-link {
+    background: #7135d5;
+    color: #ffffff;
+    box-shadow: 0 8px 20px #7135d530;
+}
+
+.live-demo-link:hover {
+    background: #5421ad;
+    padding: 15px 50px;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px #7135d540;
+}
+
+/* GitHub Repository */
+.github-link {
+    border-color: #e4deeb;
+    background: #ffffff;
+    color: #362b46;
+}
+
+.github-link:hover {
+    border-color: #7135d5;
+    color: #7135d5;
+    padding: 15px 50px;
+    transform: translateY(-3px);
+}
+
+.details-link-note {
+  color: #898393;
+  font-size: 0.82rem;
+}
+
+
+
+
+/* =========================================
+   PROJECT PAGE ENTRANCE ANIMATIONS
+========================================= */
+
+.details-heading {
+  animation: fadeInUp 0.7s ease both;
+}
+
+.screenshot-section {
+  animation: fadeIn 0.9s ease both;
+  animation-delay: 0.15s;
+}
+
+.details-links {
+  animation: fadeInUp 0.8s ease both;
+  animation-delay: 0.25s;
+}
+
+
+/* Student project page */
+.student-concept-section,
+.student-features-section,
+.student-stack-section,
+.student-project-status {
+  animation: fadeInUp 0.7s ease both;
+}
+
+
+/* Reusable animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+}
+
+
+
+
+/* ====================
+    Mobile responsive
+======================= */
+@media (max-width: 640px) {
+
+  .project-details-page {
+    padding: 0 18px;
+  }
+
+  .details-header {
+    height: 75px;
+  }
+
+  .details-header > span {
+    font-size: 0.6rem;
+  }
+
+  .details-container {
+    padding-top: 45px;
+  }
+
+  .details-heading h1 {
+    font-size: 2.3rem;
+    letter-spacing: -1px;
+  }
+
+  .details-heading > p:last-child {
+    font-size: 0.9rem;
+  }
+
+  .screenshot-section {
+    margin-top: 40px;
+  }
+
+  .screenshot-gallery {
+    min-height: 220px;
+    padding: 8px;
+    border-radius: 15px;
+  }
+
+  .gallery-image {
+    max-height: 400px;
+  }
+
+  .gallery-button {
+    width: 34px;
+    height: 34px;
+    font-size: 1.4rem;
+  }
+
+  .gallery-previous {
+    left: 9px;
+  }
+
+  .gallery-next {
+    right: 9px;
+  }
+
+  .details-links {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
