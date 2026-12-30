@@ -76,7 +76,6 @@
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: 10px;
-  margin-bottom: 10px;
 }
 
 .my-details {
@@ -123,17 +122,17 @@
 
 .my-details p:last-child {
   width: 100%;
-  max-width: 650px;
-  font-size: 1.1rem;
+  max-width: 700px;
+  font-size: 0.9rem;
   font-weight: 500;
-  margin-top: 20px;
+  margin-top: 10px;
   color: #898393;
 }
 
 .text-accent-new {
   margin-top: 10px;
   width: 100%;
-  max-width: 500px;
+  max-width: 700px;
   display: inline-flex;
   background: linear-gradient(110deg, #a052ed, #6630c5);
   -webkit-background-clip: text;
@@ -1510,7 +1509,7 @@ button:focus-visible {
 
 
   .my-details p:last-child {
-    font-size: 1rem;
+    font-size: 0.77rem;
   }
 
   .image-of-me {

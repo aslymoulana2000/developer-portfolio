@@ -4,7 +4,7 @@ import ProjectDetails from './pages/ProjectDetails.jsx';
 import ProjectDetailsTwo from './pages/ProjectDetailsTwo.jsx'
 import './App.css';
 
-import myphoto from './assets/web-Page-image.png';
+import myphoto from './assets/1Web-Page-Image.png';
 import alogo from './assets/logo.png';
 
 function HomePage() {
@@ -100,10 +100,11 @@ function HomePage() {
               </h1>
 
               <p>
-                I develop practical digital applications across frontend
-                and backend engineering, LLM integration, and Python-based
-                machine learning — combining software engineering with
-                intelligent features to solve real-world problems.
+                Data Analytics undergraduate with a strong interest in AI engineering and full-stack
+                development. Knowledgeable in system design with experience building web and mobile
+                applications. Familiar with DevOps practices, CI/CD, Docker and cloud deployments.
+                Passionate about developing scalable and efficient software solutions, and seeking an internship
+                opportunity to contribute to real-world projects while further strengthening technical skills.
               </p>
 
             </div>
@@ -382,7 +383,7 @@ function HomePage() {
                 that are useful, intelligent, and user-focused.
               </p>
 
-              <a href="projects" className="about-link">
+              <a href="#projects" className="about-link">
                 Explore My Projects <span>↗</span>
               </a>
 

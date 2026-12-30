@@ -1,12 +1,26 @@
 .work-in-prog {
-    border-bottom: 1px solid #f1080830;
-    text-align: center;
-    padding-bottom: 20px;
-    font-size: 4rem;
-    margin-top: -50px;
-    margin-bottom: 20px;
-    font-weight: 800;
-    color: #282035;
+  background: #7135d540;
+  border-radius: 30px;
+  text-align: center;
+  padding-bottom: 5px;
+  font-size: 1.8rem;
+  margin-right: 280px;
+  margin-left: 280px;
+  margin-top: -50px;
+  margin-bottom: 20px;
+  font-weight: 1000;
+  color: #7135d5;
+  box-shadow: 0 20px 20px #7135d520;
+  transition: all 0.25s ease;
+}
+
+.work-in-prog:hover {
+  transform: translateY(-10px);
+  border-radius: 50px;
+  padding: 15px 50px;
+  background: #f1080830;
+  color: #f10808;
+  box-shadow: 0 20px 20px #f1080840;
 }
 
 
