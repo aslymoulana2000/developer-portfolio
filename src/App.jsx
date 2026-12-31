@@ -333,7 +333,7 @@ function HomePage() {
                   <span>Tailwind CSS</span>
                   <span>Python</span>
                   <span>PostgreSQL</span>
-                  <span>LightBGM</span>
+                  <span>LightGBM</span>
                   <span>SHAP</span>
                   <span>LLM Integration</span>
                 </div>
