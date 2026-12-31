@@ -630,7 +630,7 @@ function HomePage() {
 
               <h2>
                 Have an idea?
-                <span> Let's build somthing meaningful.</span>
+                <span> Let's turn it into a meaningful product.</span>
               </h2>
 
               <p>
